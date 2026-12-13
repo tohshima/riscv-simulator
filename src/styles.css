@@ -263,3 +263,16 @@ textarea {
   margin-right: 4px;
   vertical-align: -1px;
 }
+/* ── Footer（ライセンス表示） ───────────────────────── */
+.app-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 4px 20px;
+  font-size: 11px;
+  color: var(--fg-dim);
+  border-top: 1px solid var(--border);
+  margin-top: 12px;
+}
+.app-footer a { color: var(--accent); text-decoration: none; }
+.app-footer a:hover { text-decoration: underline; }

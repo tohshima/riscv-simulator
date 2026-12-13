@@ -105,6 +105,17 @@ export function App() {
             <GanttView snap={snap} />
           </>
         )}
+        <footer className="app-footer">
+          <span>
+            riscv-simulator — MIT License © 2026 tohshima
+          </span>
+          <span>
+            使用ライブラリ: React / React DOM / Scheduler（MIT）—{' '}
+            <a href="https://github.com/tohshima/riscv-simulator/blob/main/LICENSES.md" target="_blank" rel="noreferrer">
+              ライセンス一覧（LICENSES.md）
+            </a>
+          </span>
+        </footer>
       </main>
     </div>
   );

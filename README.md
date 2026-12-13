@@ -163,4 +163,20 @@ riscv_simulator/
 
 ## 9. ライセンス
 
-MIT
+本体は [MIT License](LICENSE)（© 2026 tohshima）。
+
+### サードパーティライブラリ
+
+- **React / React DOM / Scheduler**: MIT（runtime・公開ページに同梱）
+- **TypeScript**: Apache-2.0、**Vite / Vitest / Rollup** ほか: MIT / ISC / BSD（dev・ビルド時のみ使用）
+- 全依存のライセンス一覧は [LICENSES.md](LICENSES.md)（自動生成）を参照
+
+### ライセンス／脆弱性監査
+
+```bash
+npm run audit:licenses   # LICENSES.md を生成（依存ライセンス一覧）
+npm run audit:vuln       # npm audit（脆弱性が 1 件でもあれば失敗）
+npm run audit:all        # 両方
+```
+
+GitHub Actions のデプロイワークフローでも push ごとに `audit:all` を実行し、脆弱性が検出された場合はデプロイを停止する。
