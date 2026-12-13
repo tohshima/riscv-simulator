@@ -180,3 +180,12 @@ npm run audit:all        # 両方
 ```
 
 GitHub Actions のデプロイワークフローでも push ごとに `audit:all` を実行し、脆弱性が検出された場合はデプロイを停止する。
+
+### 監査レポート（コミットごと自動生成）
+
+`npm install` 時に git pre-commit フック（[scripts/install-hooks.mjs](scripts/install-hooks.mjs)）が自動インストールされ、**コミットのたびに**監査を実行して [reports/audit-report.md](reports/audit-report.md) を再生成・コミットに含めます。脆弱性が検出された場合はコミット自体を中断します。
+
+```bash
+npm run report            # レポートを手動生成
+SKIP_AUDIT_HOOK=1 git …  # フックを一時的に無効化
+```

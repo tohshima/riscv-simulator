@@ -13,7 +13,9 @@
     "test:watch": "vitest",
     "audit:licenses": "node scripts/audit.mjs --licenses",
     "audit:vuln": "node scripts/audit.mjs --vuln",
-    "audit:all": "node scripts/audit.mjs"
+    "audit:all": "node scripts/audit.mjs",
+    "report": "node scripts/audit-report.mjs",
+    "prepare": "node scripts/install-hooks.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
